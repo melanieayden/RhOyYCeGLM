@@ -1,0 +1,16 @@
+import random
+
+def generate_random_numbers():
+    random_numbers = []
+    for i in range(10):
+        random_numbers.append(random.randint(1, 100))
+    return random_numbers
+
+random_numbers = generate_random_numbers()
+print(random_numbers)
+
+max_num = max(random_numbers)
+min_num = min(random_numbers)
+
+print(f"The maximum number is: {max_num}")
+print(f"The minimum number is: {min_num}")
